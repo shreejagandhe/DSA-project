@@ -1,0 +1,5 @@
+24BD1A663A,Bhargav,Chowdary,Marouthu,KMIT,CSM,B,bhargav@gmail.com
+24BD1A0515,Sai,Shivani,NR,KMIT,CSE,A,shivani@gmail.com
+245324733023,Soumith,Gadagoju,-,NGIT,CSE,A,soumith@gmail.com
+24P81A6616,Shreeja,Gandhe,-,KMCE,CSM,A,shreeja@gmail.com
+24P81A6609,Srinidhi,Challa,-,KMCE,CSM,A,srinidhi@gmail.com
